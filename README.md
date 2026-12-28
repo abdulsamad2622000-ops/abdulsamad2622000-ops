@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="./banner.svg" alt="Abdul Sammad Rehmani · Founder & CEO, Novastackhub" width="100%">
+
 # Hi, I'm Abdul Sammad Rehmani 👋
 
 **Founder & CEO, [Novastackhub](https://novastackhub.com)** · Full-stack developer · Karachi, Pakistan
@@ -9,7 +11,9 @@
 [![Novastackhub](https://img.shields.io/badge/novastackhub.com-1E3A8A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://novastackhub.com)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-00BCD4?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/923168738819)
 [![Email](https://img.shields.io/badge/info@novastackhub.com-1E3A8A?style=for-the-badge&logo=gmail&logoColor=white)](mailto:info@novastackhub.com)
-[![YouTube](https://img.shields.io/badge/YouTube-00BCD4?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@Novastackhub)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-00BCD4?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdulsammadrehmani)
+[![Facebook](https://img.shields.io/badge/Facebook-1E3A8A?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/share/1GCfaUY7A8/)
+[![Instagram](https://img.shields.io/badge/Instagram-00BCD4?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/abdulsamadrehmani2622000)
 
 </div>
 
